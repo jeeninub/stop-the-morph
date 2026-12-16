@@ -53,4 +53,5 @@ for sigma, passes in [(18, 1), (35, 1), (35, 2), (70, 1), (1e9, 1)]:
         cv2.putText(c, name, (4, 16), 0, 0.42, (0, 0, 255), 1)
         row.append(c)
     tiles.append(np.vstack(row))
+(root / "docs" / "figures").mkdir(parents=True, exist_ok=True)   # not committed: clip frames
 cv2.imwrite(str(root / "docs" / "figures" / "ghosting.jpg"), np.hstack(tiles))

@@ -19,7 +19,8 @@ import numpy as np  # noqa: E402
 import config  # noqa: E402
 from video_io import read_video  # noqa: E402
 
-FIG = config.ROOT / "docs" / "figures"
+FIG = config.ROOT / "docs" / "figures"   # not committed: frames of the private clips
+FIG.mkdir(parents=True, exist_ok=True)
 GLOVE_LO, GLOVE_HI = (0, 70, 30), (20, 200, 120)    # HSV range of the sheet's glove leather
 SHOW = [8, 24, 40, 56, 72, 88]
 

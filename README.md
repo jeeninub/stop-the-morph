@@ -147,6 +147,10 @@ Other switches: `--no-upscale`, `--no-eye`, `--sheet path.png`. Every tunable nu
 
 The clips are not in this repo (they are private); put them anywhere and pass the path.
 
+**Figures:** the `docs/figures/*.jpg` files named below contain frames from the private clips, so
+they are not published here. The experiment scripts regenerate them locally from the clips, and
+I can share them directly on request.
+
 ## Files
 
 | file | what it does |
