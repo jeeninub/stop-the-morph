@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+models/
+data/
+outputs/
+*.mp4
+.tmp/
